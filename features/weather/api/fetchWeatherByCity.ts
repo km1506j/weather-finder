@@ -14,10 +14,13 @@ export async function fetchWeatherByCity(
     city: string
 ): Promise<Result> {
     const API_KEY = process.env.NEXT_PUBLIC_OPENWEATHER_API_KEY!;
-    
+
     /* ===== geo ===== */
     const geoRes = await fetch(buildGeoUrl(city, API_KEY));
     const geoData = await geoRes.json();
+    if (!geoData[0]) {
+        throw new Error("位置情報を取得できませんでした");
+    }
     const { lat, lon } = geoData[0];
 
     /* ===== weather ===== */
