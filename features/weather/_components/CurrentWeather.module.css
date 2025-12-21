@@ -1,0 +1,49 @@
+.current {
+    margin-top: 24px;
+}
+
+.title {
+    font-size: 1.2rem;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+/* カード */
+.card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    padding: 16px 20px;
+    border-radius: 12px;
+
+    background: linear-gradient(135deg,
+            #e0f2fe,
+            #f0f9ff);
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* 天気アイコン */
+.icon {
+    width: 72px;
+    height: 72px;
+}
+
+/* テキスト部分 */
+.info {
+    display: flex;
+    flex-direction: column;
+}
+
+.description {
+    font-size: 1rem;
+    color: #334155;
+    margin-bottom: 4px;
+}
+
+.temp {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #0f172a;
+}

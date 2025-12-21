@@ -1,0 +1,13 @@
+.forecast {
+    margin-top: 32px;
+}
+
+.title {
+    font-size: 20px;
+    margin-bottom: 16px;
+}
+
+.list {
+    display: grid;
+    gap: 12px;
+}
