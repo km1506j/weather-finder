@@ -18,7 +18,6 @@ export async function fetchWeatherByCity(
     /* ===== geo ===== */
     const geoRes = await fetch(buildGeoUrl(city, API_KEY));
     const geoData = await geoRes.json();
-    console.log(API_KEY)
     if (!geoData[0]) {
         throw new Error("位置情報を取得できませんでした");
     }
